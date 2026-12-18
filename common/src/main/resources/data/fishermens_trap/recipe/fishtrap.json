@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "minecraft:string",
+    "X": "minecraft:stick"
+  },
+  "pattern": [
+    "X#X",
+    "###",
+    "X#X"
+  ],
+  "result": {
+    "count": 1,
+    "id": "fishermens_trap:fishtrap"
+  }
+}

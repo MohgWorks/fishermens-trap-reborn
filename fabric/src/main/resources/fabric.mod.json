@@ -1,0 +1,35 @@
+{
+    "schemaVersion": 1,
+    "id": "${mod_id}",
+    "version": "${version}",
+    "name": "${mod_name}",
+    "description": "${description}",
+    "authors": [
+        "${mod_author}"
+    ],
+    "contributors": [
+        "Uraneptus (original mod)",
+        "toomanykitkats (idea and textures)"
+    ],
+    "contact": {
+        "sources": "https://github.com/MohgWorks/fishermens-trap-reborn",
+        "issues": "https://github.com/MohgWorks/fishermens-trap-reborn/issues"
+    },
+    "license": "${license}",
+    "icon": "${mod_id}.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "dev.uraneptus.fishermens_trap.fabric.FishermensTrapFabric"
+        ],
+        "client": [
+            "dev.uraneptus.fishermens_trap.fabric.FishermensTrapFabricClient"
+        ]
+    },
+    "depends": {
+        "fabricloader": ">=${fabric_loader_version}",
+        "fabric-api": "*",
+        "minecraft": "~${minecraft_version}",
+        "java": ">=${java_version}"
+    }
+}
